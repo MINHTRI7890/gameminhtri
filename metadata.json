@@ -1,0 +1,6 @@
+{
+  "name": "Arena Legend: 2D Action Brawler",
+  "description": "Đấu trường hành động 2D tốc độ cao với 10 thần binh, 13 trang bị chiến thuật MOBA, 5 linh thú, 6 cổ vật, xưởng gộp siêu bùa và 4 chiều không gian viễn chinh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
